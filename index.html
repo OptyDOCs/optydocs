@@ -261,6 +261,21 @@ code{font-family:"JetBrains Mono",monospace;font-size:.88em;background:var(--pan
   padding:5px 0;min-height:32px}
 .foot-col a:hover{color:#35c8f2;text-decoration:none}
 .foot-col a svg{flex:0 0 auto}
+.foot-social{display:flex;align-items:center;gap:10px;padding:6px 0}
+.foot-col .foot-social a{width:42px;height:42px;min-height:42px;padding:0;justify-content:center;
+  border:1px solid var(--line2);border-radius:50%;background:rgba(255,255,255,.03);
+  transition:border-color .18s ease,background .18s ease,transform .18s ease}
+.foot-col .foot-social a:hover{transform:translateY(-2px)}
+.foot-col .foot-social a:focus-visible{outline:2px solid #35c8f2;outline-offset:3px}
+.foot-col .foot-social .social-instagram{color:#f06595}
+.foot-col .foot-social .social-instagram:hover{border-color:rgba(240,101,149,.65);background:rgba(225,48,108,.14)}
+.foot-col .foot-social .social-facebook{color:#4d9fff}
+.foot-col .foot-social .social-facebook:hover{border-color:rgba(24,119,242,.7);background:rgba(24,119,242,.16)}
+.foot-col .foot-social .social-linkedin{color:#35a7e8}
+.foot-col .foot-social .social-linkedin:hover{border-color:rgba(10,102,194,.75);background:rgba(10,102,194,.18)}
+.foot-col .foot-social .social-website{color:#35c8f2}
+.foot-col .foot-social .social-website:hover{border-color:rgba(0,183,235,.75);background:rgba(0,183,235,.14)}
+@media (prefers-reduced-motion:reduce){.foot-col .foot-social a{transition:none}.foot-col .foot-social a:hover{transform:none}}
 .foot-bottom{max-width:1240px;margin:52px auto 0;border-top:1px solid var(--line);
   padding:22px 0 calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
   display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;
@@ -2722,8 +2737,20 @@ add chain=output connection-mark=WAN2_conn action=mark-routing new-routing-mark=
       <b>Company</b>
       <a href="https://www.optylinks.com" target="_blank" rel="noopener">About Optylinks</a>
       <a href="https://www.optylinks.com" target="_blank" rel="noopener">Optylinks Website</a>
-      <a href="https://www.facebook.com/Optylinks" target="_blank" rel="noopener">Facebook Page</a>
-      <a href="https://www.instagram.com/optylinks" target="_blank" rel="noopener">Instagram</a>
+      <div class="foot-social" aria-label="Optylinks social media and website">
+        <a class="social-instagram" href="https://www.instagram.com/optylinks" target="_blank" rel="noopener" aria-label="Optylinks on Instagram" title="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.25"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a class="social-facebook" href="https://www.facebook.com/Optylinks" target="_blank" rel="noopener" aria-label="Optylinks on Facebook" title="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21.5v-7.2h2.42l.36-2.8H13.5V9.71c0-.81.23-1.36 1.39-1.36h1.48V5.85c-.26-.03-1.14-.11-2.16-.11-2.14 0-3.61 1.3-3.61 3.7v2.06H8.18v2.8h2.42v7.2h2.9Z"/></svg>
+        </a>
+        <a class="social-linkedin" href="https://www.linkedin.com/company/optylinks/" target="_blank" rel="noopener" aria-label="Optylinks on LinkedIn" title="LinkedIn">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.22 8.09h4.56V23H.22V8.09Zm8.12 0h4.37v2.04h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7V23h-4.55v-7.3c0-1.74-.03-3.99-2.43-3.99-2.44 0-2.81 1.9-2.81 3.86V23H8.34V8.09Z"/></svg>
+        </a>
+        <a class="social-website" href="https://www.optylinks.com" target="_blank" rel="noopener" aria-label="Optylinks website — optylinks.com" title="optylinks.com">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19"/><path d="M12 2.5a14.5 14.5 0 0 1 0 19 14.5 14.5 0 0 1 0-19Z"/></svg>
+        </a>
+      </div>
       <a href="https://wa.me/923203112345" target="_blank" rel="noopener">Request a Demo</a>
     </nav>
     <div class="foot-col">
