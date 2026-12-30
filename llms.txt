@@ -1,0 +1,41 @@
+# OptyDOCs by Optylinks
+
+> Step-by-step configuration guides for ISP operators and network engineers. Watch the video, read the guide, do it yourself. Guides are available in English and Roman Urdu at https://docs.optylinks.com
+
+## Sections
+
+- [OMS](https://docs.optylinks.com): ISP management system guides by Optylinks.
+- [OptyPOS](https://docs.optylinks.com): Point-of-sale system guides.
+- [MikroTik](https://docs.optylinks.com): Complete MikroTik configuration guides.
+- [OLTs](https://docs.optylinks.com): OLT configuration guides for Huawei, VSOL, ZTE, BDCOM, C-Data, TP-Link and other brands.
+- [Switches](https://docs.optylinks.com): Switch configuration guides.
+- [FreeRADIUS](https://docs.optylinks.com): FreeRADIUS installation and configuration.
+- [Ubuntu Server](https://docs.optylinks.com): Ubuntu Server installation and setup.
+- [For ISPs](https://docs.optylinks.com): ISP network design guides.
+- [Blog](https://docs.optylinks.com): Articles and updates.
+
+## Guides
+
+- MikroTik CAKE: fix ping under load with CAKE queue configuration.
+- MikroTik Safe Mode: safe configuration changes without losing access.
+- PPPoE server: MikroTik PPPoE server setup for ISPs.
+- MikroTik queues & PCQ: bandwidth management with queues and PCQ.
+- MikroTik DHCP server: DHCP setup and options.
+- MikroTik firewall: essential firewall rules.
+- FastTrack rule: when to use FastTrack and when to avoid it.
+- Latency issues: diagnosing and fixing network latency.
+- MikroTik hotspot: hotspot setup for users.
+- Advanced MikroTik configurations: advanced router setups.
+- VLAN configuration: VLAN design for ISP networks.
+- Load balancing (PCC): PCC load balancing across multiple WAN links.
+- Failover: recursive failover for multi-WAN setups.
+- Multi-WAN complete design: full multi-WAN network design.
+- Huawei OLT: Huawei OLT configuration.
+- VSOL OLT: VSOL OLT configuration.
+- Other OLT brands: ZTE, BDCOM, C-Data, TP-Link and more.
+- Install FreeRADIUS: step-by-step FreeRADIUS installation and authentication testing.
+- Install Ubuntu Server: Ubuntu Server installation, static IP with Netplan, first security steps.
+
+## About
+
+OptyDOCs is the documentation site of Optylinks (https://www.optylinks.com), maker of OMS (ISP management), OptyPOS (point of sale), HRM and OptySMS. Commands in guides follow official vendor configurations; always verify against your firmware version before applying.
