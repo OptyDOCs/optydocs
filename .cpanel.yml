@@ -3,3 +3,4 @@ deployment:
   tasks:
     - export DEPLOYPATH=/home/optylinks/docs.optylinks.com/
     - /bin/cp index.html $DEPLOYPATH
+    - /bin/cp llms.txt $DEPLOYPATH
