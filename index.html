@@ -3003,5 +3003,47 @@ add chain=output connection-mark=WAN2_conn action=mark-routing new-routing-mark=
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(positionThumb);
 })();
 </script>
+
+<style>
+#nyOverlay{position:fixed;inset:0;background:rgba(2,10,20,.72);backdrop-filter:blur(4px);z-index:9999;display:none;align-items:center;justify-content:center;padding:20px}
+#nyOverlay.show{display:flex}
+#nyCard{position:relative;max-width:440px;width:100%;text-align:center;background:linear-gradient(160deg,#0a1f3a,#061426);border:1px solid rgba(0,201,192,.45);border-radius:22px;padding:38px 30px 30px;color:#eaf6ff;box-shadow:0 24px 70px rgba(0,0,0,.55);animation:nyPop .45s ease}
+@keyframes nyPop{from{transform:scale(.9) translateY(14px);opacity:0}to{transform:none;opacity:1}}
+#nyCard .ny-spark{font-size:34px;letter-spacing:8px}
+#nyCard h2{margin:10px 0 4px;font-size:34px;line-height:1.15;background:linear-gradient(90deg,#00b7eb,#00c9c0);-webkit-background-clip:text;background-clip:text;color:transparent}
+#nyCard .ny-year{font-size:15px;letter-spacing:6px;color:#8fd8e8;font-weight:700}
+#nyCard p{color:#c7dcee;line-height:1.65;margin:14px 0 4px;font-size:15.5px}
+#nyCard .ny-ur{color:#9fc3dd;font-size:14px}
+#nyClose{position:absolute;top:10px;right:14px;background:none;border:0;color:#8fb6cf;font-size:24px;cursor:pointer;line-height:1}
+#nyBtn{margin-top:20px;background:linear-gradient(90deg,#00b7eb,#00c9c0);color:#02141d;border:0;border-radius:99px;padding:13px 34px;font-weight:800;font-size:15px;cursor:pointer}
+@media print{#nyOverlay{display:none!important}}
+</style>
+<div id="nyOverlay" role="dialog" aria-modal="true" aria-labelledby="nyTitle">
+  <div id="nyCard">
+    <button id="nyClose" aria-label="Close">&times;</button>
+    <div class="ny-spark" aria-hidden="true">✨🎆✨</div>
+    <div class="ny-year">2027</div>
+    <h2 id="nyTitle">Happy New Year!</h2>
+    <p>May Allah bless your new year with barkat, sehat, kamyabi and sukoon. Ameen. 🤲</p>
+    <p class="ny-ur">Allah Pak 2027 aap ke liye barkat, sehat, kamyabi aur sukoon ka saal banaye.</p>
+    <p class="ny-ur">— Team Optylinks</p>
+    <button id="nyBtn" type="button">Shukriya! ✨</button>
+  </div>
+</div>
+<script>
+(function(){
+  var now=new Date(), preview=/[?&]preview=1/.test(location.search);
+  var inWindow = now.getFullYear()===2027 && now.getMonth()===0 && now.getDate()<=7;
+  if(!preview && !inWindow) return;
+  try{ if(!preview && localStorage.getItem('optydocs-ny2027-dismissed')) return; }catch(e){}
+  var ov=document.getElementById('nyOverlay');
+  setTimeout(function(){ ov.classList.add('show'); }, 600);
+  function close(){ ov.classList.remove('show'); try{localStorage.setItem('optydocs-ny2027-dismissed','1');}catch(e){} }
+  document.getElementById('nyClose').addEventListener('click',close);
+  document.getElementById('nyBtn').addEventListener('click',close);
+  ov.addEventListener('click',function(e){ if(e.target===ov) close(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
 </body>
 </html>
